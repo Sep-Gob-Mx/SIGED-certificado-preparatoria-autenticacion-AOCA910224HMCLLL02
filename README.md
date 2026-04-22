@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-AOCA910224HMCLLL02
+AOCA910224HMCLLL02
